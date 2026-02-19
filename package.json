@@ -1,0 +1,13 @@
+{
+  "name": "tfjs-assignment",
+  "version": "1.0.0",
+  "description": "TensorFlow.js visualization assignment",
+  "type": "module",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.17.0",
+    "@tensorflow/tfjs-vis": "^1.5.1"
+  }
+}
